@@ -1,0 +1,5 @@
+{
+  "AE_THRESHOLD": 0.015,
+  "GRACE_PERIOD": 1.0,
+  "SMOOTHING_WINDOW": 10
+}

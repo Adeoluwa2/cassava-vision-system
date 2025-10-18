@@ -1,0 +1,2 @@
+timestamp,length_cm,thickness_cm,volume_cm3,volume_err,shape,color,color_conf,ae_error,frame_image_path
+2025-10-17T19:25:13,23.596,5.743,203.75,4.07,Conical,light_brown,0.8261,0.014206,cassava_logs\TME420\plot_5\images\TME420_plot_5_2025-10-17T19-25-13_ID1.jpg

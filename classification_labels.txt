@@ -1,0 +1,4 @@
+white
+yellow
+light_brown
+dark_brown
