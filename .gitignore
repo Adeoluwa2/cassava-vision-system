@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.env/
+.venv/
+venv/
+
+# Big/derived artifacts
+*.h5
+*.pb
+*.pbtxt
+*.tflite
+*.ckpt*
+*.pt
+*.onnx
+runs/
+outputs/
+*.csv
+*.json
+*.npz
+*.npy
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
